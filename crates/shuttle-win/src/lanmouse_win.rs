@@ -68,7 +68,7 @@ pub fn ensure_lan_mouse() -> Result<PathBuf> {
         .collect();
     if actual_hex != LAN_MOUSE_WIN_SHA256 {
         let _ = fs::remove_file(&zip_path);
-        bail!("Lan Mouse 校验失败 (SHA-256 不匹配)");
+        bail!("Lan Mouse 校验失败 (实际 {actual_hex} != 预期 {LAN_MOUSE_WIN_SHA256})");
     }
 
     let extract = Command::new("tar.exe")

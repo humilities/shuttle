@@ -10,7 +10,7 @@ pub const LAN_MOUSE_PORT: u16 = 4242;
 pub const LAN_MOUSE_WIN_URL: &str =
     "https://github.com/feschber/lan-mouse/releases/download/v0.11.0/lan-mouse-windows-x86_64.zip";
 pub const LAN_MOUSE_WIN_SHA256: &str =
-    "c43d211ec1af3eaea0cd585ac5c415776000355c3fcb9742fa2513f32dab55ba";
+    "f94f4e9bc6e64c5f97f497e6491f3cf478c80f2b2a3e13d88ea18cea581c06a0";
 
 pub fn opposite(side: &str) -> &'static str {
     match side {
