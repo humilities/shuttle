@@ -1,0 +1,18 @@
+[package]
+name = "shuttle-linux"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "shuttle"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+gtk4 = { version = "0.10", features = ["v4_18"] }
+libadwaita = { version = "0.8", features = ["v1_7"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+shuttle-core = { path = "../shuttle-core" }
+tokio = { version = "1", features = ["fs", "io-std", "io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }

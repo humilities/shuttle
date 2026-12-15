@@ -1,0 +1,19 @@
+[package]
+name = "shuttle-win"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "shuttle"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+eframe = "0.31"
+russh = { version = "0.63", default-features = false, features = ["flate2", "ring", "rsa"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+shuttle-core = { path = "../shuttle-core" }
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
