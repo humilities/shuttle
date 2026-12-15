@@ -1,0 +1,21 @@
+[package]
+name = "shuttle"
+version = "1.0.0"
+edition = "2021"
+description = "在 Fedora 与 Windows 之间穿梭键鼠，并用 SSH 传文件"
+license = "MIT"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+gtk4 = { version = "0.10", features = ["v4_18"] }
+libadwaita = { version = "0.8", features = ["v1_7"] }
+russh = "0.63"
+russh-sftp = "2.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "rt-multi-thread", "sync", "time"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
